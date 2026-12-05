@@ -1,0 +1,13 @@
+{
+  "name": "privacy-tools",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Privacy tools",
+  "scripts": {
+    "lint": "markdownlint -i node_modules \"**/*.md\"",
+    "lint:fix": "markdownlint -i node_modules --fix \"**/*.md\""
+  },
+  "devDependencies": {
+    "markdownlint-cli": "^0.50.1"
+  }
+}
